@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: nogomia-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_URL
+        value: https://your-frontend.pages.dev
+      - key: CFX_CLIENT_ID
+        value: ""
+      - key: CFX_CLIENT_SECRET
+        value: ""
+      - key: TEBEX_PUBLIC_TOKEN
+        value: ""
+      - key: TEBEX_API_KEY
+        value: ""
+      - key: TEBEX_WEBHOOK_SECRET
+        value: ""
